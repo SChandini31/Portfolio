@@ -1,45 +1,96 @@
-# Chandini — Developer Portfolio
+# Chandini | Personal Portfolio
 
-A responsive dark navy/blue React + Vite portfolio with animated sections, project filtering, skills, experience, certifications and contact links.
+A personal portfolio website showcasing my skills, projects, experience, and journey as a Computer Science Engineering student and aspiring Software Developer.
 
-## Requirements
+## 🌐 Live Demo
 
-Use Node.js 18.18+ (Node.js 20 LTS is recommended) and npm.
+[View My Portfolio](YOUR_DEPLOYED_PORTFOLIO_URL)
 
-## Run locally
+## 👩‍💻 About Me
 
-```bash
-npm install
-npm run dev
-```
+Hi, I'm **S. Chandini**, a Computer Science and Engineering student at The Apollo University, graduating in 2027.
 
-Open the local URL printed by Vite (usually http://localhost:5173).
+I'm interested in full-stack development and building practical software applications. I enjoy exploring new technologies, solving problems, and continuously improving my development skills.
 
-## Production build
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js, JavaScript, HTML5, CSS3
+- **Styling:** CSS
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
+- **Build Tool:** Vite
+- **Version Control:** Git and GitHub
+
+## 🚀 Featured Projects
+
+Some of the projects showcased in my portfolio:
+
+- **Apollo Research Management System:** A MERN stack application for managing research publications, users, and approval workflows.
+- **Battery SOH & RUL Dashboard:** A dashboard for visualizing battery State of Health and Remaining Useful Life predictions.
+- **SmartMark:** A smart bookmark and knowledge management application.
+- **SUTRA – Student Performance Tracker:** A student performance tracking project.
+- **Content Management System:** A web-based content management application.
+- **Job Portal:** A platform for job-related opportunities and applications.
+
+## 💼 Experience
+
+- **Frontend Developer Intern – Webvoid**
+- **Research Intern – IIT Tirupati, Department of Computer Science and Engineering**
+
+## ⚙️ Run Locally
+
+### Prerequisites
+
+- Node.js 18.18 or later
+- npm
+- Git
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/my-portfolio.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd my-portfolio
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+### Production Build
 
 ```bash
 npm run build
+```
+
+To preview the production build:
+
+```bash
 npm run preview
 ```
 
-The production-ready site is generated in `dist/`.
+## 📬 Connect With Me
 
-## Personalize before publishing
+- **GitHub:** https://github.com/SChandini31
+- **LinkedIn:** https://www.linkedin.com/in/s-chandini-93395b2b8/
+- **Email:** skokila624@gmail.com
 
-1. Open `src/data.js`.
-2. Replace `profile.email`, `profile.github` and `profile.linkedin` with your real links.
-3. Add your resume PDF as `public/Chandini-Resume.pdf` (or change `profile.resume`).
-4. Add repository URLs in each project's `repo` field.
-5. Verify every project description, technology stack and status against the current implementation. The CMS, SUTRA and Job Portal cards intentionally use broad starter copy where detailed specifications were not available.
-6. For projects without a public demo, keep `demo` empty; the site will show “Preview coming soon”.
+---
 
-## Deploy on Vercel
-
-1. Push this folder to a GitHub repository.
-2. Import the repository in Vercel.
-3. Framework preset: **Vite**.
-4. Build command: `npm run build`.
-5. Output directory: `dist`.
-6. Deploy.
-
-No environment variables or backend are required for this static portfolio.
+⭐ Thank you for visiting my portfolio!
