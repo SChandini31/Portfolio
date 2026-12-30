@@ -4,7 +4,7 @@ A personal portfolio website showcasing my skills, projects, experience, and jou
 
 ## 🌐 Live Demo
 
-[View My Portfolio](YOUR_DEPLOYED_PORTFOLIO_URL)
+[View My Portfolio](https://portfolio-mocha-mu-27.vercel.app/)
 
 ## 👩‍💻 About Me
 
