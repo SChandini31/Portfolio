@@ -73,24 +73,3 @@ Some of the projects showcased in my portfolio:
 
 5. Open the local URL displayed in your terminal.
 
-### Production Build
-
-```bash
-npm run build
-```
-
-To preview the production build:
-
-```bash
-npm run preview
-```
-
-## 📬 Connect With Me
-
-- **GitHub:** https://github.com/SChandini31
-- **LinkedIn:** https://www.linkedin.com/in/s-chandini-93395b2b8/
-- **Email:** skokila624@gmail.com
-
----
-
-⭐ Thank you for visiting my portfolio!
